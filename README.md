@@ -1,6 +1,6 @@
 <!--HEADER-->
 <p align="center">
-  <img src="https://github.com/sakemin/sakemin/releases/download/live/header.png?v=491" width="640" height="320" alt="run 491 · as noise-excited ISTFT · read as a spectrogram, one random phase per bin, re-analyzed">
+  <img src="https://github.com/sakemin/sakemin/releases/download/live/header.png?v=492" width="640" height="320" alt="run 492 · as generated · random transposed CNN · no training, no gradient">
 </p>
 <!--/HEADER-->
 
